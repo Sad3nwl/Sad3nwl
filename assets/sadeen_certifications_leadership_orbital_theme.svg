@@ -16,7 +16,25 @@
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
     <circle cx="1.2" cy="1.2" r=".8" fill="#239D9A" opacity=".13"/>
   </pattern>
-  
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#E0FFF8}
+    .muted{fill:#70A5A8}.silver{fill:#62FCE5}.white{fill:#E0FFF8}
+    .micro{font-size:9px;letter-spacing:1.8px}
+    .heading{font-size:12px;letter-spacing:.35px;font-weight:700;fill:#E0FFF8}
+    .issuer{font-size:9px;fill:#62FCE5;letter-spacing:1.15px}
+    .tag{font-size:8.5px;fill:#70A5A8;letter-spacing:1.2px}
+    .panel{fill:url(#glass);stroke:#164354;stroke-opacity:.68;stroke-width:1.1}
+    .edge{fill:none;stroke:url(#chrome);stroke-width:1.2;stroke-dasharray:38 460;opacity:.7;animation:edge 7s linear infinite}
+    .entry{opacity:0;animation:rise .75s ease forwards}
+    .e1{animation-delay:.1s}.e2{animation-delay:.22s}.e3{animation-delay:.34s}
+    .e4{animation-delay:.46s}.e5{animation-delay:.58s}.e6{animation-delay:.7s}.e7{animation-delay:.82s}
+    .pulse{animation:pulse 2.6s ease-in-out infinite}
+    .scan{animation:scan 7s ease-in-out infinite}
+    @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+    @keyframes edge{to{stroke-dashoffset:-498}}
+    @keyframes scan{0%{transform:translateY(0);opacity:0}20%{opacity:.25}80%{opacity:.25}100%{transform:translateY(460px);opacity:0}}
+  </style>
 </defs>
 <rect width="920" height="560" rx="30" fill="url(#bg)"/>
 <rect width="920" height="560" rx="30" fill="url(#dots)"/>
@@ -115,12 +133,19 @@
 
 
 <style>
-  text{font-family:Arial,Helvetica,sans-serif!important;fill:#263445!important}
-  .silver,.tech,.issuer,.eyebrow,.cat,.num,.sub,.tag,.dim,.muted,.desc,.link{fill:#64748b!important}
-  .white,.heading,.name,.title{fill:#263445!important}
-  .panel,.node{fill:#ffffff!important;stroke:#d9e0e8!important;stroke-opacity:1!important}
-  .panelGlow,.scanline{display:none!important}
-  *{animation:none!important;filter:none!important}
-  svg{background:#f7f9fc}
-</style>
-</svg>
+text{font-family:'Courier New',monospace!important}
+.panel,.node{fill:#071722!important;stroke:#00F0D0!important;stroke-opacity:.48!important}
+.panelGlow{fill:#00F0D0!important;opacity:.035!important}
+.edge{stroke:#00F0D0!important;opacity:.58!important}
+.link{stroke:#00F0D0!important;stroke-opacity:.55!important}
+.heading,.name,.title{fill:#E0FFF8!important}
+.muted,.dim,.sub,.desc,.tag,.issuer,.eyebrow,.cat,.num{fill:#70A5A8!important}
+.silver,.tech{fill:#00F0D0!important}
+.white{fill:#E0FFF8!important}
+.scanline{opacity:.16}
+.digital-pulse{animation:digitalPulse 3.2s ease-in-out infinite}
+.digital-scan{animation:digitalScan 8s linear infinite}
+@keyframes digitalPulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes digitalScan{0%{transform:translateY(0);opacity:0}12%{opacity:.22}88%{opacity:.12}100%{transform:translateY(520px);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></svg>
