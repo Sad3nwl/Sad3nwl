@@ -6,16 +6,16 @@
     <stop offset="0" stop-color="#050B12"/><stop offset=".52" stop-color="#081722"/><stop offset="1" stop-color="#03070D"/>
   </linearGradient>
   <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#E0FFF8"/><stop offset=".22" stop-color="#cbd3dc"/><stop offset=".48" stop-color="#66727f"/><stop offset=".7" stop-color="#e7edf3"/><stop offset="1" stop-color="#7d8996"/>
+    <stop offset="0" stop-color="#E0FFF8"/><stop offset=".22" stop-color="#A6FFF2"/><stop offset=".48" stop-color="#70A5A8"/><stop offset=".7" stop-color="#E0FFF8"/><stop offset="1" stop-color="#239D9A"/>
   </linearGradient>
   <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#f5f7fa"/><stop offset=".5" stop-color="#8BFF4A"/><stop offset="1" stop-color="#39434e"/>
+    <stop offset="0" stop-color="#E0FFF8"/><stop offset=".5" stop-color="#70A5A8"/><stop offset="1" stop-color="#164354"/>
   </linearGradient>
   <radialGradient id="aura">
-    <stop offset="0" stop-color="#b9c8d8" stop-opacity=".22"/><stop offset="1" stop-color="#9bbbd7" stop-opacity="0"/>
+    <stop offset="0" stop-color="#A6FFF2" stop-opacity=".22"/><stop offset="1" stop-color="#62FCE5" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="chipFace" cx="35%" cy="22%" r="85%">
-    <stop offset="0" stop-color="#f8fafc"/><stop offset=".24" stop-color="#239D9A"/><stop offset=".56" stop-color="#46515d"/><stop offset="1" stop-color="#061018"/>
+    <stop offset="0" stop-color="#E0FFF8"/><stop offset=".24" stop-color="#239D9A"/><stop offset=".56" stop-color="#164354"/><stop offset="1" stop-color="#061018"/>
   </radialGradient>
   <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
     <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -32,8 +32,8 @@
 </defs>
 <style>
   text{font-family:Arial,Helvetica,sans-serif;fill:#E0FFF8}
-  .silver{fill:#00F0D0}.dim{fill:#78838f}.white{fill:#E0FFF8}
-  .thin{fill:none;stroke:#8BFF4A;stroke-opacity:.42;stroke-width:1.2}
+  .silver{fill:#00F0D0}.dim{fill:#70A5A8}.white{fill:#E0FFF8}
+  .thin{fill:none;stroke:#70A5A8;stroke-opacity:.42;stroke-width:1.2}
   .pulse{animation:pulse 3s ease-in-out infinite}
   .float{animation:float 5s ease-in-out infinite}
   .spin{transform-origin:850px 265px;animation:spin 28s linear infinite}
@@ -53,9 +53,9 @@
 <ellipse cx="850" cy="270" rx="360" ry="280" fill="url(#aura)"/>
 
 <!-- Top navigation line -->
-<path d="M38 76H1162" stroke="#697582" stroke-opacity=".55"/>
+<path d="M38 76H1162" stroke="#70A5A8" stroke-opacity=".55"/>
 <path d="M38 76L55 59H245" fill="none" stroke="#00F0D0" stroke-opacity=".45"/>
-<circle cx="48" cy="42" r="4" fill="#e7edf3" class="pulse"/>
+<circle cx="48" cy="42" r="4" fill="#E0FFF8" class="pulse"/>
 <text x="65" y="47" font-size="13" letter-spacing="2" class="silver">SADEEN@AI  /  PROFILE</text>
 <text x="1160" y="47" text-anchor="end" font-size="11" letter-spacing="2.2" class="dim">INTELLIGENCE  •  DATA  •  INNOVATION</text>
 
@@ -127,13 +127,13 @@
 
   <!-- central AI mark -->
   <path d="M812 204H888L915 231V293L888 320H812L785 293V231Z"
-        fill="#061018" stroke="#8BFF4A" stroke-opacity=".9" stroke-width="1.8"/>
+        fill="#061018" stroke="#70A5A8" stroke-opacity=".9" stroke-width="1.8"/>
   <path d="M817 215H883L904 236V288L883 309H817L796 288V236Z"
-        fill="url(#micro)" stroke="#8995a2" stroke-opacity=".55" stroke-width="1.1"/>
+        fill="url(#micro)" stroke="#70A5A8" stroke-opacity=".55" stroke-width="1.1"/>
   <path d="M812 204L850 224L888 204M785 293L812 272M915 293L888 272"
         fill="none" stroke="#00F0D0" stroke-opacity=".55" stroke-width="1"/>
   <text x="850" y="268" text-anchor="middle" font-size="42" font-weight="700" letter-spacing="2" fill="url(#chrome)">AI</text>
-  <path d="M817 283H883" stroke="#8BFF4A" stroke-opacity=".8"/>
+  <path d="M817 283H883" stroke="#70A5A8" stroke-opacity=".8"/>
   <text x="850" y="299" text-anchor="middle" font-size="8" letter-spacing="2.5" class="silver">NEURAL CORE</text>
 
   <!-- signal traces inside the chip -->
@@ -155,19 +155,19 @@
   <text x="620" y="411">DATA INPUT</text>
   <text x="1000" y="411">AI OUTPUT</text>
 </g>
-<path d="M48 535H1152" stroke="#687582" stroke-opacity=".42"/>
+<path d="M48 535H1152" stroke="#70A5A8" stroke-opacity=".42"/>
 <g>
   <text x="55" y="565" font-size="10" letter-spacing="2" class="dim">EDUCATION</text>
   <text x="55" y="590" font-size="13" class="white">AI &amp; Data Science</text>
-  <path d="M310 550V594" stroke="#687582" stroke-opacity=".45"/>
+  <path d="M310 550V594" stroke="#70A5A8" stroke-opacity=".45"/>
   <text x="340" y="565" font-size="10" letter-spacing="2" class="dim">UNIVERSITY</text>
   <text x="340" y="590" font-size="13" class="white">Al-Zaytoonah University of Jordan</text>
-  <path d="M720 550V594" stroke="#687582" stroke-opacity=".45"/>
+  <path d="M720 550V594" stroke="#70A5A8" stroke-opacity=".45"/>
   <text x="750" y="565" font-size="10" letter-spacing="2" class="dim">EXPLORING</text>
   <text x="750" y="590" font-size="13" class="white">Advanced RAG  /  XAI  /  Deep Learning</text>
 </g>
 <text x="1150" y="610" text-anchor="end" font-size="9" letter-spacing="1.5" class="dim">LEARN • BUILD • INNOVATE</text>
-<g fill="#e7edf3">
+<g fill="#E0FFF8">
   <circle cx="490" cy="113" r="2" class="twinkle"/><circle cx="1080" cy="470" r="2" class="twinkle"/>
   <circle cx="625" cy="470" r="1.8" class="twinkle"/><circle cx="1110" cy="220" r="1.8" class="twinkle"/>
 </g>
