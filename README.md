@@ -1,115 +1,99 @@
-<div align="center">
+# Hi, I'm Sadeen Abdelalrahman 👋
 
-  <img src="assets/sadeen_about_ai_holographic_processor.svg"
-       width="100%"
-       alt="Sadeen Abdelalrahman - AI Profile"/>
+**Passionate AI Engineer & Data Analyst | AI & Data Science Student**
 
-</div>
+I'm an AI & Data Science student at **Al-Zaytoonah University of Jordan**, interested in turning data into insight and ideas into intelligent, meaningful solutions.
 
----
+My areas of interest include:
+- Machine Learning
+- Data Science
+- Natural Language Processing (NLP)
+- Generative AI
 
-<div align="center">
-
-  <img src="assets/sadeen_tech_stack_orbital_black.svg"
-       width="100%"
-       alt="Sadeen's Tech Stack"/>
-
-</div>
+Currently exploring **Advanced RAG, Explainable AI (XAI), and Deep Learning**.
 
 ---
 
-<div align="center">
+## 🛠️ Technical Skills
 
-  <img src="assets/sadeen_featured_projects_chrome_redesign.svg"
-       width="100%"
-       alt="Sadeen's Featured Projects"/>
-
-</div>
-
----
-
-<div align="center">
-
-  <img src="assets/sadeen_certifications_leadership_orbital_theme.svg"
-       width="100%"
-       alt="Sadeen's Certifications and Leadership"/>
-
-</div>
+| Area | Tools & Technologies |
+|---|---|
+| **Programming** | Python, Java, SQL |
+| **Data Science** | Pandas, NumPy, Plotly, Matplotlib, Seaborn, Power BI |
+| **AI & Machine Learning** | Scikit-learn, TensorFlow, LangChain |
+| **Development Tools** | PyCharm, Google Colab, Jupyter, Streamlit |
+| **Version Control** | Git, GitHub |
+| **Databases** | MySQL |
 
 ---
 
-<h2 align="center">◈ GITHUB ACTIVITY</h2>
+## 💻 Featured Projects
 
-<div align="center">
+### 1. Brain Tumor Detection & XAI
+Brain tumor classification using **MobileNetV2 Transfer Learning**, with **Grad-CAM** explainability.
 
-  <table>
-    <tr>
-      <td align="center">
-        <img
-          src="https://github-readme-stats.vercel.app/api?username=Sad3nwl&show_icons=true&hide_border=true&border_radius=12&bg_color=061018&title_color=E0FFF8&icon_color=00F0D0&text_color=A6FFF2&include_all_commits=true&cache_seconds=21600"
-          height="175"
-          alt="GitHub Statistics"
-        />
-      </td>
-      <td align="center">
-        <img
-          src="https://streak-stats.demolab.com?user=Sad3nwl&hide_border=true&border_radius=12&background=061018&ring=00F0D0&fire=62FCE5&currStreakLabel=00F0D0&sideLabels=A6FFF2&dates=70A5A8&currStreakNum=E0FFF8&sideNums=E0FFF8"
-          height="175"
-          alt="GitHub Streak"
-        />
-      </td>
-    </tr>
-  </table>
+**Technologies:** MobileNetV2, Grad-CAM
 
-  <br/>
+### 2. Arabic RAG Wikipedia
+Arabic Retrieval-Augmented Generation with source-grounded answers from Wikipedia articles.
 
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Sad3nwl&bg_color=061018&color=00F0D0&line=00F0D0&point=62FCE5&area=true&hide_border=true"
-    width="96%"
-    alt="GitHub Contribution Activity Graph"
-  />
+**Technologies:** LangChain, ChromaDB
 
-</div>
+### 3. CarInsight Dashboard
+Interactive automotive analytics dashboard with KPIs, dynamic filters, and data visualizations.
+
+**Technologies:** Python, Plotly, Streamlit
+
+### 4. News Classification
+News article classification using TF-IDF feature extraction and Machine Learning algorithms.
+
+**Technologies:** NLP, TF-IDF, Machine Learning
+
+### 5. Arabic Sentiment Analysis
+Arabic review classification into **Positive, Negative, and Mixed** sentiment categories.
+
+**Technologies:** NLP, Python, Machine Learning
+
+### 6. Pharmacy Management System
+Java console application for inventory and prescriptions using Object-Oriented Programming.
+
+**Technologies:** Java, OOP, Encapsulation
 
 ---
 
-<h2 align="center">◈ LET'S CONNECT</h2>
+## 📜 Certifications & Leadership
 
-<div align="center">
+### Leadership
+- **Event Organizer** — Al-Zaytoonah University
 
-<p>
-  I'm always open to collaborating on AI and Data Science projects,
-  exploring new technologies, and connecting with fellow developers.
-</p>
+### Certifications
+- Azure AI Certification — Microsoft
+- Python for Data Science, AI & Development — IBM / Coursera
+- Databases and SQL for Data Science with Python — IBM / Coursera
+- Data Analysis with Python — IBM / Coursera
+- Object-Oriented Programming Paradigm — HTUx
+- Introduction: Setup Development Environment — HTUx
 
-<br/>
+---
 
-<a href="https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322">
-  <img src="https://img.shields.io/badge/LINKEDIN-061018?style=for-the-badge&logo=linkedin&logoColor=00F0D0&labelColor=061018"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:sadeenabdelrahman2@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-061018?style=for-the-badge&logo=gmail&logoColor=00F0D0&labelColor=061018"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Sad3nwl">
-  <img src="https://img.shields.io/badge/GITHUB-061018?style=for-the-badge&logo=github&logoColor=00F0D0&labelColor=061018"/>
-</a>
+## 📊 GitHub Activity
 
-<br/><br/>
+Explore my repositories and contribution activity on [GitHub](https://github.com/Sad3nwl).
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061018,50:0B2632,100:061018&height=2&section=header" width="85%"/>
+---
 
-<br/>
+## 🤝 Let's Connect
 
-<h3>
-  <em>"Building intelligence, one project at a time."</em>
-</h3>
+I'm always open to collaborating on AI and Data Science projects, exploring new technologies, and connecting with fellow developers.
 
-<p>
-  <sub> S ADEEN  ·  AI & DATA SCIENCE · 2026 </sub>
-</p>
+- **LinkedIn:** [Sadeen Abdelrahman](https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322)
+- **Email:** [sadeenabdelrahman2@gmail.com](mailto:sadeenabdelrahman2@gmail.com)
+- **GitHub:** [Sad3nwl](https://github.com/Sad3nwl)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:061018,50:0B2632,100:061018&height=110&section=footer" width="100%"/>
+---
 
-</div>
+> “Building intelligence, one project at a time.”
+
+*Sadeen · AI & Data Science · 2026*
+
+**Think · Experiment · Build · Innovate**
