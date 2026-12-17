@@ -24,13 +24,13 @@
   text{font-family:Arial,Helvetica,sans-serif;fill:#E0FFF8}
   .muted{fill:#70A5A8}.silver{fill:#62FCE5}.white{fill:#E0FFF8}
   .micro{font-size:10px;letter-spacing:2px}
-  .heading{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#dce2e8}
+  .heading{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#A6FFF2}
   .tech{font-size:14px;fill:#E0FFF8}
-  .sub{font-size:12px;fill:#b0bac4}
-  .orb{fill:none;stroke:#aeb8c2;stroke-opacity:.26}
-  .link{fill:none;stroke:#aeb8c2;stroke-opacity:.43;stroke-width:1.2;stroke-dasharray:4 7;animation:dash 18s linear infinite}
+  .sub{font-size:12px;fill:#70A5A8}
+  .orb{fill:none;stroke:#70A5A8;stroke-opacity:.26}
+  .link{fill:none;stroke:#70A5A8;stroke-opacity:.43;stroke-width:1.2;stroke-dasharray:4 7;animation:dash 18s linear infinite}
   .node{fill:url(#glass);stroke:#164354;stroke-opacity:.68;stroke-width:1.1}
-  .nodeTop{stroke:#e1e6eb;stroke-opacity:.65;stroke-width:1.5;fill:none}
+  .nodeTop{stroke:#E0FFF8;stroke-opacity:.65;stroke-width:1.5;fill:none}
   .module{opacity:0;animation:rise .8s ease forwards}
   .m1{animation-delay:.1s}.m2{animation-delay:.25s}.m3{animation-delay:.4s}
   .m4{animation-delay:.55s}.m5{animation-delay:.7s}.m6{animation-delay:.85s}
@@ -50,7 +50,7 @@
 <!-- Dark canvas -->
 <rect width="920" height="560" rx="34" fill="url(#bg)"/>
 <rect width="920" height="560" rx="34" fill="url(#dots)"/>
-<ellipse cx="460" cy="285" rx="300" ry="235" fill="#c5d0db" opacity=".055" filter="url(#soft)"/>
+<ellipse cx="460" cy="285" rx="300" ry="235" fill="#A6FFF2" opacity=".055" filter="url(#soft)"/>
 <rect x="1.5" y="1.5" width="917" height="557" rx="32" fill="none" stroke="#1A5262" stroke-opacity=".42"/>
 
 <!-- Header -->
@@ -60,7 +60,7 @@
   <circle r="5" fill="#00F0D0" class="pulse"/>
   <text x="15" y="4" class="micro silver">SYSTEM ONLINE</text>
 </g>
-<path d="M42 87H878" stroke="#7d8994" stroke-opacity=".35"/>
+<path d="M42 87H878" stroke="#239D9A" stroke-opacity=".35"/>
 
 <!-- Orbital geometry behind modules -->
 <g class="spin">
@@ -77,10 +77,10 @@
 
 <!-- Central core -->
 <g>
-  <circle cx="460" cy="284" r="94" fill="#0A1D29" stroke="#697580" stroke-opacity=".75" stroke-width="1.5"/>
+  <circle cx="460" cy="284" r="94" fill="#0A1D29" stroke="#239D9A" stroke-opacity=".75" stroke-width="1.5"/>
   <circle cx="460" cy="284" r="82" fill="none" stroke="url(#chrome)" stroke-opacity=".55" stroke-width="1.4" stroke-dasharray="60 18 12 18" class="spin"/>
-  <circle cx="460" cy="284" r="68" fill="none" stroke="#9da8b3" stroke-opacity=".22"/>
-  <circle cx="460" cy="284" r="55" fill="#061018" stroke="#d3dbe2" stroke-opacity=".32"/>
+  <circle cx="460" cy="284" r="68" fill="none" stroke="#70A5A8" stroke-opacity=".22"/>
+  <circle cx="460" cy="284" r="55" fill="#061018" stroke="#A6FFF2" stroke-opacity=".32"/>
   <path d="M430 267L460 246L490 267V301L460 322L430 301Z" fill="none" stroke="url(#chrome)" stroke-width="1.5"/>
   <path d="M445 274H475M445 284H475M445 294H475" stroke="#00F0D0" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
   <text x="460" y="350" text-anchor="middle" font-size="11" letter-spacing="3" class="silver">TECH STACK</text>
@@ -94,7 +94,7 @@
   <text x="75" y="130" class="micro muted">01 / CODE</text>
   <text x="75" y="153" class="heading">PROGRAMMING</text>
   <text x="75" y="177" class="tech">Python  ·  Java  ·  SQL</text>
-  <circle cx="264" cy="124" r="3" fill="#f1f4f7" class="pulse"/>
+  <circle cx="264" cy="124" r="3" fill="#E0FFF8" class="pulse"/>
 </g>
 
 <!-- Module 02 -->
@@ -105,7 +105,7 @@
   <text x="371" y="140" class="heading">DATA SCIENCE</text>
   <text x="371" y="160" class="sub">Pandas · NumPy · Plotly</text>
   <text x="371" y="178" class="sub">Matplotlib · Seaborn · Power BI</text>
-  <circle cx="549" cy="111" r="3" fill="#f1f4f7" class="pulse"/>
+  <circle cx="549" cy="111" r="3" fill="#E0FFF8" class="pulse"/>
 </g>
 
 <!-- Module 03 -->
@@ -116,7 +116,7 @@
   <text x="656" y="153" class="heading">AI &amp; MACHINE LEARNING</text>
   <text x="656" y="177" class="tech">Scikit-learn · TensorFlow</text>
   <text x="656" y="193" class="sub">LangChain</text>
-  <circle cx="845" cy="124" r="3" fill="#f1f4f7" class="pulse"/>
+  <circle cx="845" cy="124" r="3" fill="#E0FFF8" class="pulse"/>
 </g>
 
 <!-- Module 04 -->
@@ -127,7 +127,7 @@
   <text x="75" y="409" class="heading">DEVELOPMENT TOOLS</text>
   <text x="75" y="432" class="sub">PyCharm · Google Colab</text>
   <text x="75" y="449" class="sub">Jupyter · Streamlit</text>
-  <circle cx="264" cy="380" r="3" fill="#f1f4f7" class="pulse"/>
+  <circle cx="264" cy="380" r="3" fill="#E0FFF8" class="pulse"/>
 </g>
 
 <!-- Module 05 -->
@@ -137,7 +137,7 @@
   <text x="371" y="401" class="micro muted">05 / COLLABORATION</text>
   <text x="371" y="425" class="heading">VERSION CONTROL</text>
   <text x="371" y="450" class="tech">Git  ·  GitHub</text>
-  <circle cx="549" cy="394" r="3" fill="#f1f4f7" class="pulse"/>
+  <circle cx="549" cy="394" r="3" fill="#E0FFF8" class="pulse"/>
 </g>
 
 <!-- Module 06 -->
@@ -147,14 +147,14 @@
   <text x="656" y="386" class="micro muted">06 / STORAGE</text>
   <text x="656" y="409" class="heading">DATABASES</text>
   <text x="656" y="435" class="tech">MySQL</text>
-  <circle cx="845" cy="380" r="3" fill="#f1f4f7" class="pulse"/>
+  <circle cx="845" cy="380" r="3" fill="#E0FFF8" class="pulse"/>
 </g>
 
 <!-- Footer -->
-<path d="M42 500H878" stroke="#7d8994" stroke-opacity=".35"/>
+<path d="M42 500H878" stroke="#239D9A" stroke-opacity=".35"/>
 <text x="44" y="528" class="micro muted">LEARN  •  EXPLORE  •  BUILD  •  INNOVATE</text>
 <text x="876" y="528" text-anchor="end" class="micro silver">S.A. / 2026</text>
-<rect x="40" y="88" width="840" height="2" fill="#e4eaf0" opacity=".23" class="scan"/>
+<rect x="40" y="88" width="840" height="2" fill="#A6FFF2" opacity=".23" class="scan"/>
 
 
 
