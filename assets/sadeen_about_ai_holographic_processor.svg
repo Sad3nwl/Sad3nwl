@@ -30,22 +30,7 @@
     <circle cx="1" cy="1" r=".7" fill="#E0FFF8" opacity=".16"/>
   </pattern>
 </defs>
-<style>
-  text{font-family:Arial,Helvetica,sans-serif;fill:#E0FFF8}
-  .silver{fill:#00F0D0}.dim{fill:#70A5A8}.white{fill:#E0FFF8}
-  .thin{fill:none;stroke:#70A5A8;stroke-opacity:.42;stroke-width:1.2}
-  .pulse{animation:pulse 3s ease-in-out infinite}
-  .float{animation:float 5s ease-in-out infinite}
-  .spin{transform-origin:850px 265px;animation:spin 28s linear infinite}
-  .spin-rev{transform-origin:850px 265px;animation:spin 22s linear infinite reverse}
-  .dash{stroke-dasharray:4 10;animation:dash 16s linear infinite}
-  .twinkle{animation:twinkle 3.4s ease-in-out infinite}
-  @keyframes pulse{0%,100%{opacity:.28}50%{opacity:1}}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes dash{to{stroke-dashoffset:-280}}
-  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
-</style>
+
 
 <rect width="1200" height="620" rx="30" fill="url(#bg)"/>
 <rect width="1200" height="620" rx="30" fill="url(#grid)"/>
@@ -175,19 +160,12 @@
 
 
 <style>
-text{font-family:'Courier New',monospace!important}
-.panel,.node{fill:#071722!important;stroke:#00F0D0!important;stroke-opacity:.48!important}
-.panelGlow{fill:#00F0D0!important;opacity:.035!important}
-.edge{stroke:#00F0D0!important;opacity:.58!important}
-.link{stroke:#00F0D0!important;stroke-opacity:.55!important}
-.heading,.name,.title{fill:#E0FFF8!important}
-.muted,.dim,.sub,.desc,.tag,.issuer,.eyebrow,.cat,.num{fill:#70A5A8!important}
-.silver,.tech{fill:#00F0D0!important}
-.white{fill:#E0FFF8!important}
-.scanline{opacity:.16}
-.digital-pulse{animation:digitalPulse 3.2s ease-in-out infinite}
-.digital-scan{animation:digitalScan 8s linear infinite}
-@keyframes digitalPulse{0%,100%{opacity:.35}50%{opacity:1}}
-@keyframes digitalScan{0%{transform:translateY(0);opacity:0}12%{opacity:.22}88%{opacity:.12}100%{transform:translateY(520px);opacity:0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></svg>
+  text{font-family:Arial,Helvetica,sans-serif!important;fill:#263445!important}
+  .silver,.tech,.issuer,.eyebrow,.cat,.num,.sub,.tag,.dim,.muted,.desc,.link{fill:#64748b!important}
+  .white,.heading,.name,.title{fill:#263445!important}
+  .panel,.node{fill:#ffffff!important;stroke:#d9e0e8!important;stroke-opacity:1!important}
+  .panelGlow,.scanline{display:none!important}
+  *{animation:none!important;filter:none!important}
+  svg{background:#f7f9fc}
+</style>
+</svg>
