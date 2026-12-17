@@ -3,13 +3,13 @@
 <desc id="desc">A redesigned black monochrome orbital interface showing Sadeen's programming, data science, AI, development, version control, and database tools.</desc>
 <defs>
   <radialGradient id="bg" cx="50%" cy="48%" r="75%">
-    <stop offset="0" stop-color="#171b20"/><stop offset=".52" stop-color="#090b0e"/><stop offset="1" stop-color="#020304"/>
+    <stop offset="0" stop-color="#14223A"/><stop offset=".52" stop-color="#0B1428"/><stop offset="1" stop-color="#070B16"/>
   </radialGradient>
   <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#f5f7f9"/><stop offset=".48" stop-color="#68727c"/><stop offset="1" stop-color="#d8dfe5"/>
+    <stop offset="0" stop-color="#EAF6FF"/><stop offset=".48" stop-color="#38BDF8"/><stop offset="1" stop-color="#BDEBFF"/>
   </linearGradient>
   <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#1b2026" stop-opacity=".92"/><stop offset="1" stop-color="#080a0d" stop-opacity=".95"/>
+    <stop offset="0" stop-color="#1A2A47" stop-opacity=".92"/><stop offset="1" stop-color="#101D34" stop-opacity=".95"/>
   </linearGradient>
   <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
     <feGaussianBlur stdDeviation="4" result="blur"/>
@@ -17,19 +17,19 @@
   </filter>
   <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-    <circle cx="1.2" cy="1.2" r=".8" fill="#aab4be" opacity=".13"/>
+    <circle cx="1.2" cy="1.2" r=".8" fill="#8BA9C9" opacity=".13"/>
   </pattern>
 </defs>
 <style>
-  text{font-family:Arial,Helvetica,sans-serif;fill:#edf1f4}
-  .muted{fill:#858f99}.silver{fill:#c4ccd4}.white{fill:#f6f7f8}
+  text{font-family:Arial,Helvetica,sans-serif;fill:#EAF6FF}
+  .muted{fill:#8297B2}.silver{fill:#A8C7E8}.white{fill:#EAF6FF}
   .micro{font-size:10px;letter-spacing:2px}
   .heading{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#dce2e8}
-  .tech{font-size:14px;fill:#eef1f4}
+  .tech{font-size:14px;fill:#EAF6FF}
   .sub{font-size:12px;fill:#b0bac4}
   .orb{fill:none;stroke:#aeb8c2;stroke-opacity:.26}
   .link{fill:none;stroke:#aeb8c2;stroke-opacity:.43;stroke-width:1.2;stroke-dasharray:4 7;animation:dash 18s linear infinite}
-  .node{fill:url(#glass);stroke:#737e89;stroke-opacity:.68;stroke-width:1.1}
+  .node{fill:url(#glass);stroke:#38506E;stroke-opacity:.68;stroke-width:1.1}
   .nodeTop{stroke:#e1e6eb;stroke-opacity:.65;stroke-width:1.5;fill:none}
   .module{opacity:0;animation:rise .8s ease forwards}
   .m1{animation-delay:.1s}.m2{animation-delay:.25s}.m3{animation-delay:.4s}
@@ -51,13 +51,13 @@
 <rect width="920" height="560" rx="34" fill="url(#bg)"/>
 <rect width="920" height="560" rx="34" fill="url(#dots)"/>
 <ellipse cx="460" cy="285" rx="300" ry="235" fill="#c5d0db" opacity=".055" filter="url(#soft)"/>
-<rect x="1.5" y="1.5" width="917" height="557" rx="32" fill="none" stroke="#8d98a3" stroke-opacity=".42"/>
+<rect x="1.5" y="1.5" width="917" height="557" rx="32" fill="none" stroke="#466080" stroke-opacity=".42"/>
 
 <!-- Header -->
 <text x="42" y="46" font-size="17" font-weight="700" letter-spacing="3" class="white">MY DIGITAL TOOLKIT</text>
 <text x="42" y="67" class="micro muted">SADEEN ABDELALRAHMAN  /  TECH STACK</text>
 <g transform="translate(790 40)">
-  <circle r="5" fill="#e5eaf0" class="pulse"/>
+  <circle r="5" fill="#67D5E8" class="pulse"/>
   <text x="15" y="4" class="micro silver">SYSTEM ONLINE</text>
 </g>
 <path d="M42 87H878" stroke="#7d8994" stroke-opacity=".35"/>
@@ -77,12 +77,12 @@
 
 <!-- Central core -->
 <g>
-  <circle cx="460" cy="284" r="94" fill="#080a0d" stroke="#697580" stroke-opacity=".75" stroke-width="1.5"/>
+  <circle cx="460" cy="284" r="94" fill="#101D34" stroke="#697580" stroke-opacity=".75" stroke-width="1.5"/>
   <circle cx="460" cy="284" r="82" fill="none" stroke="url(#chrome)" stroke-opacity=".55" stroke-width="1.4" stroke-dasharray="60 18 12 18" class="spin"/>
   <circle cx="460" cy="284" r="68" fill="none" stroke="#9da8b3" stroke-opacity=".22"/>
   <circle cx="460" cy="284" r="55" fill="#11161b" stroke="#d3dbe2" stroke-opacity=".32"/>
   <path d="M430 267L460 246L490 267V301L460 322L430 301Z" fill="none" stroke="url(#chrome)" stroke-width="1.5"/>
-  <path d="M445 274H475M445 284H475M445 294H475" stroke="#e5eaf0" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+  <path d="M445 274H475M445 284H475M445 294H475" stroke="#67D5E8" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
   <text x="460" y="350" text-anchor="middle" font-size="11" letter-spacing="3" class="silver">TECH STACK</text>
   <circle cx="460" cy="284" r="4" fill="#fff" filter="url(#glow)" class="pulse"/>
 </g>
@@ -155,4 +155,6 @@
 <text x="44" y="528" class="micro muted">LEARN  •  EXPLORE  •  BUILD  •  INNOVATE</text>
 <text x="876" y="528" text-anchor="end" class="micro silver">S.A. / 2026</text>
 <rect x="40" y="88" width="840" height="2" fill="#e4eaf0" opacity=".23" class="scan"/>
+
+<style>.spin,.spin-rev,.spinBack,.dash,.link,.panelGlow,.edge,.scan{animation:none!important}.scan{display:none!important}.entry,.module{opacity:1!important;animation:none!important;transform:none!important}.float{animation:gentleFloat 8s ease-in-out infinite!important}.pulse,.twinkle{animation:gentleGlow 4.5s ease-in-out infinite!important}@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes gentleGlow{0%,100%{opacity:.72}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
 </svg>
