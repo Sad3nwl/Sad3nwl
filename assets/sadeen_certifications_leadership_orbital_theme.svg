@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" role="img" aria-label="Certifications and Leadership">
 <defs>
   <radialGradient id="bg" cx="50%" cy="48%" r="75%">
-    <stop offset="0" stop-color="#14223A"/><stop offset=".52" stop-color="#0B1428"/><stop offset="1" stop-color="#070B16"/>
+    <stop offset="0" stop-color="#071925"/><stop offset=".52" stop-color="#06111B"/><stop offset="1" stop-color="#03070D"/>
   </radialGradient>
   <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#EAF6FF"/><stop offset=".48" stop-color="#38BDF8"/><stop offset="1" stop-color="#BDEBFF"/>
+    <stop offset="0" stop-color="#E0FFF8"/><stop offset=".48" stop-color="#00F0D0"/><stop offset="1" stop-color="#A6FFF2"/>
   </linearGradient>
   <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#1A2A47" stop-opacity=".96"/><stop offset="1" stop-color="#101D34" stop-opacity=".98"/>
+    <stop offset="0" stop-color="#0B2632" stop-opacity=".96"/><stop offset="1" stop-color="#0A1D29" stop-opacity=".98"/>
   </linearGradient>
   <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
     <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
   <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-    <circle cx="1.2" cy="1.2" r=".8" fill="#8BA9C9" opacity=".13"/>
+    <circle cx="1.2" cy="1.2" r=".8" fill="#239D9A" opacity=".13"/>
   </pattern>
   <style>
-    text{font-family:Arial,Helvetica,sans-serif;fill:#EAF6FF}
-    .muted{fill:#8297B2}.silver{fill:#A8C7E8}.white{fill:#EAF6FF}
+    text{font-family:Arial,Helvetica,sans-serif;fill:#E0FFF8}
+    .muted{fill:#70A5A8}.silver{fill:#62FCE5}.white{fill:#E0FFF8}
     .micro{font-size:9px;letter-spacing:1.8px}
     .heading{font-size:12px;letter-spacing:.35px;font-weight:700;fill:#e6ebef}
-    .issuer{font-size:9px;fill:#A8C7E8;letter-spacing:1.15px}
-    .tag{font-size:8.5px;fill:#8297B2;letter-spacing:1.2px}
-    .panel{fill:url(#glass);stroke:#38506E;stroke-opacity:.68;stroke-width:1.1}
+    .issuer{font-size:9px;fill:#62FCE5;letter-spacing:1.15px}
+    .tag{font-size:8.5px;fill:#70A5A8;letter-spacing:1.2px}
+    .panel{fill:url(#glass);stroke:#164354;stroke-opacity:.68;stroke-width:1.1}
     .edge{fill:none;stroke:url(#chrome);stroke-width:1.2;stroke-dasharray:38 460;opacity:.7;animation:edge 7s linear infinite}
     .entry{opacity:0;animation:rise .75s ease forwards}
     .e1{animation-delay:.1s}.e2{animation-delay:.22s}.e3{animation-delay:.34s}
@@ -39,13 +39,13 @@
 <rect width="920" height="560" rx="30" fill="url(#bg)"/>
 <rect width="920" height="560" rx="30" fill="url(#dots)"/>
 <ellipse cx="460" cy="282" rx="360" ry="235" fill="#c5d0db" opacity=".045" filter="url(#soft)"/>
-<rect x="1.5" y="1.5" width="917" height="557" rx="29" fill="none" stroke="#466080" stroke-opacity=".42"/>
+<rect x="1.5" y="1.5" width="917" height="557" rx="29" fill="none" stroke="#1A5262" stroke-opacity=".42"/>
 
 <!-- Header -->
 <text x="42" y="45" font-size="17" font-weight="700" letter-spacing="2.5" class="white">CERTIFICATIONS &amp; LEADERSHIP</text>
 <text x="878" y="44" text-anchor="end" class="micro muted">SADEEN ABDELALRAHMAN / MILESTONES</text>
 <g transform="translate(42 75)">
-  <circle cx="3" cy="0" r="3.5" fill="#67D5E8" class="pulse" filter="url(#glow)"/>
+  <circle cx="3" cy="0" r="3.5" fill="#00F0D0" class="pulse" filter="url(#glow)"/>
   <text x="16" y="4" class="micro silver">CONTINUOUS LEARNING · PROFESSIONAL GROWTH</text>
 </g>
 <text x="878" y="79" text-anchor="end" class="micro silver">07 ACHIEVEMENTS</text>
@@ -56,11 +56,11 @@
  <path d="M42 125Q42 111 56 111H246Q260 111 260 125V443Q260 457 246 457H56Q42 457 42 443Z" class="panel"/>
  <path d="M58 112H126" stroke="url(#chrome)" stroke-width="1.5" opacity=".8"/>
  <text x="62" y="145" class="micro muted">01 / LEADERSHIP</text>
- <circle cx="151" cy="225" r="57" fill="none" stroke="#466080" stroke-opacity=".22"/>
+ <circle cx="151" cy="225" r="57" fill="none" stroke="#1A5262" stroke-opacity=".22"/>
  <circle cx="151" cy="225" r="45" fill="none" stroke="url(#chrome)" stroke-opacity=".55" stroke-dasharray="52 15 8 15"/>
  <path d="M151 192L159 216L184 225L159 234L151 258L143 234L118 225L143 216Z" fill="none" stroke="url(#chrome)" stroke-width="1.5"/>
- <circle cx="151" cy="225" r="4" fill="#EAF6FF" filter="url(#glow)" class="pulse"/>
- <path d="M62 294H240" stroke="#38506E" stroke-opacity=".4"/>
+ <circle cx="151" cy="225" r="4" fill="#E0FFF8" filter="url(#glow)" class="pulse"/>
+ <path d="M62 294H240" stroke="#164354" stroke-opacity=".4"/>
  <text x="62" y="331" class="heading" font-size="15">Event Organizer</text>
  <text x="62" y="361" class="issuer">AL-ZAYTOONAH</text>
  <text x="62" y="378" class="issuer">UNIVERSITY</text>
@@ -130,5 +130,22 @@
 <text x="876" y="516" text-anchor="end" class="micro silver">S.A. / 2026</text>
 <rect x="42" y="98" width="836" height="2" fill="#e4eaf0" opacity=".2" class="scan"/>
 
-<style>.spin,.spin-rev,.spinBack,.dash,.link,.panelGlow,.edge,.scan{animation:none!important}.scan{display:none!important}.entry,.module{opacity:1!important;animation:none!important;transform:none!important}.float{animation:gentleFloat 8s ease-in-out infinite!important}.pulse,.twinkle{animation:gentleGlow 4.5s ease-in-out infinite!important}@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@keyframes gentleGlow{0%,100%{opacity:.72}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
-</svg>
+
+
+<style>
+text{font-family:'Courier New',monospace!important}
+.panel,.node{fill:#071722!important;stroke:#00F0D0!important;stroke-opacity:.48!important}
+.panelGlow{fill:#00F0D0!important;opacity:.035!important}
+.edge{stroke:#00F0D0!important;opacity:.58!important}
+.link{stroke:#00F0D0!important;stroke-opacity:.55!important}
+.heading,.name,.title{fill:#E0FFF8!important}
+.muted,.dim,.sub,.desc,.tag,.issuer,.eyebrow,.cat,.num{fill:#70A5A8!important}
+.silver,.tech{fill:#00F0D0!important}
+.white{fill:#E0FFF8!important}
+.scanline{opacity:.16}
+.digital-pulse{animation:digitalPulse 3.2s ease-in-out infinite}
+.digital-scan{animation:digitalScan 8s linear infinite}
+@keyframes digitalPulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes digitalScan{0%{transform:translateY(0);opacity:0}12%{opacity:.22}88%{opacity:.12}100%{transform:translateY(520px);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></svg>
