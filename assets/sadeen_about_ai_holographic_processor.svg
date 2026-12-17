@@ -126,11 +126,15 @@
   <path d="M736 218L850 263L964 218" fill="none" stroke="#EAF6FF" stroke-opacity=".35"/>
 
   <!-- central AI mark -->
-  <rect x="785" y="204" width="130" height="116" rx="17" fill="#080c11" stroke="#A78BFA" stroke-opacity=".8" stroke-width="1.5"/>
-  <rect x="795" y="214" width="110" height="96" rx="11" fill="url(#micro)" stroke="#8995a2" stroke-opacity=".45"/>
-  <text x="850" y="270" text-anchor="middle" font-size="42" font-weight="700" letter-spacing="2" fill="url(#chrome)">AI</text>
-  <path d="M817 285H883" stroke="#A78BFA" stroke-opacity=".7"/>
-  <text x="850" y="300" text-anchor="middle" font-size="8" letter-spacing="2.5" class="silver">NEURAL CORE</text>
+  <path d="M812 204H888L915 231V293L888 320H812L785 293V231Z"
+        fill="#080c11" stroke="#A78BFA" stroke-opacity=".9" stroke-width="1.8"/>
+  <path d="M817 215H883L904 236V288L883 309H817L796 288V236Z"
+        fill="url(#micro)" stroke="#8995a2" stroke-opacity=".55" stroke-width="1.1"/>
+  <path d="M812 204L850 224L888 204M785 293L812 272M915 293L888 272"
+        fill="none" stroke="#67D5E8" stroke-opacity=".55" stroke-width="1"/>
+  <text x="850" y="268" text-anchor="middle" font-size="42" font-weight="700" letter-spacing="2" fill="url(#chrome)">AI</text>
+  <path d="M817 283H883" stroke="#A78BFA" stroke-opacity=".8"/>
+  <text x="850" y="299" text-anchor="middle" font-size="8" letter-spacing="2.5" class="silver">NEURAL CORE</text>
 
   <!-- signal traces inside the chip -->
   <g fill="none" stroke="#BDEBFF" stroke-width="1.3" stroke-opacity=".65">
