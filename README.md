@@ -1,80 +1,115 @@
 <div align="center">
 
-# Hi, I'm Sadeen Abdelalrahman 👋
-
-### Data Science & Artificial Intelligence Student
-
-Turning data into insights and building practical AI solutions.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/Sad3nwl)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:sadeenabdelrahman2@gmail.com)
+  <img src="assets/sadeen_about_ai_holographic_processor.svg"
+       width="100%"
+       alt="Sadeen Abdelalrahman - AI Profile"/>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
-
-- 🎓 Data Science & Artificial Intelligence student at Al-Zaytoonah University of Jordan.
-- 📊 Interested in Data Analysis, Machine Learning, and Artificial Intelligence.
-- 🧹 Enjoy data cleaning, exploratory data analysis, and data visualization.
-- 🌱 Always learning through hands-on projects and experimentation.
-- 🤝 Open to collaboration, internships, and new opportunities.
-
-## 🛠️ Skills & Tools
-
-**Programming & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-**Analytics & Visualization**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-
-**AI & Development**
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=flat)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Workforce Stability Analyzer](https://github.com/Sad3nwl/Workforce-Stability-Analyzer) | Explores employee attrition patterns and presents insights in an interactive dashboard. | Python · EDA · Streamlit |
-| [Brain Tumor Detection](https://github.com/Sad3nwl/Brain-Tumor-Detection) | Deep-learning image classification for brain MRI images. | Python · CNN |
-| [Arabic Sentiment Analysis](https://github.com/Sad3nwl/arabic-sentiment-analysiss) | Natural language processing project for Arabic sentiment analysis. | Python · NLP |
-| [Movie Data Analysis](https://github.com/Sad3nwl/Movie_Data_Analysis) | Analyzes movie data to uncover trends and insights. | Python · Data Analysis |
-
-## 📊 GitHub Overview
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sad3nwl&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sad3nwl&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Sad3nwl&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <img src="assets/sadeen_tech_stack_orbital_black.svg"
+       width="100%"
+       alt="Sadeen's Tech Stack"/>
 
 </div>
 
 ---
 
-## 📫 Let's Connect
+<div align="center">
 
-I'm always happy to connect with people interested in data, AI, and technology.
+  <img src="assets/sadeen_featured_projects_chrome_redesign.svg"
+       width="100%"
+       alt="Sadeen's Featured Projects"/>
 
-- **LinkedIn:** [sadeen-abdelrahman](https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322)
-- **Email:** [sadeenabdelrahman2@gmail.com](mailto:sadeenabdelrahman2@gmail.com)
-- **GitHub:** [@Sad3nwl](https://github.com/Sad3nwl)
+</div>
+
+---
 
 <div align="center">
 
-*“Learning by building, growing through curiosity.”*
+  <img src="assets/sadeen_certifications_leadership_orbital_theme.svg"
+       width="100%"
+       alt="Sadeen's Certifications and Leadership"/>
+
+</div>
+
+---
+
+<h2 align="center">◈ GITHUB ACTIVITY</h2>
+
+<div align="center">
+
+  <table>
+    <tr>
+      <td align="center">
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=Sad3nwl&show_icons=true&hide_border=true&border_radius=12&bg_color=090B0E&title_color=F5F7F9&icon_color=C4CCD4&text_color=B6C0C9&include_all_commits=true&cache_seconds=21600"
+          height="175"
+          alt="GitHub Statistics"
+        />
+      </td>
+      <td align="center">
+        <img
+          src="https://streak-stats.demolab.com?user=Sad3nwl&hide_border=true&border_radius=12&background=090B0E&ring=C4CCD4&fire=F5F7F9&currStreakLabel=C4CCD4&sideLabels=B6C0C9&dates=858F99&currStreakNum=F5F7F9&sideNums=F5F7F9"
+          height="175"
+          alt="GitHub Streak"
+        />
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Sad3nwl&bg_color=090B0E&color=C4CCD4&line=9BA6B0&point=F5F7F9&area=true&hide_border=true"
+    width="96%"
+    alt="GitHub Contribution Activity Graph"
+  />
+
+</div>
+
+---
+
+<h2 align="center">◈ LET'S CONNECT</h2>
+
+<div align="center">
+
+<p>
+  I'm always open to collaborating on AI and Data Science projects,
+  exploring new technologies, and connecting with fellow developers.
+</p>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322">
+  <img src="https://img.shields.io/badge/LINKEDIN-090B0E?style=for-the-badge&logo=linkedin&logoColor=C4CCD4&labelColor=090B0E"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:sadeenabdelrahman2@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-090B0E?style=for-the-badge&logo=gmail&logoColor=C4CCD4&labelColor=090B0E"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/Sad3nwl">
+  <img src="https://img.shields.io/badge/GITHUB-090B0E?style=for-the-badge&logo=github&logoColor=C4CCD4&labelColor=090B0E"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020304,50:171B20,100:020304&height=2&section=header" width="85%"/>
+
+<br/>
+
+<h3>
+  <em>"Building intelligence, one project at a time."</em>
+</h3>
+
+<p>
+  <sub> S ADEEN  ·  AI & DATA SCIENCE · 2026 </sub>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020304,50:171B20,100:020304&height=110&section=footer" width="100%"/>
 
 </div>
