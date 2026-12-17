@@ -20,32 +20,7 @@
     <circle cx="1.2" cy="1.2" r=".8" fill="#239D9A" opacity=".13"/>
   </pattern>
 </defs>
-<style>
-  text{font-family:Arial,Helvetica,sans-serif;fill:#E0FFF8}
-  .muted{fill:#70A5A8}.silver{fill:#62FCE5}.white{fill:#E0FFF8}
-  .micro{font-size:10px;letter-spacing:2px}
-  .heading{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#A6FFF2}
-  .tech{font-size:14px;fill:#E0FFF8}
-  .sub{font-size:12px;fill:#70A5A8}
-  .orb{fill:none;stroke:#70A5A8;stroke-opacity:.26}
-  .link{fill:none;stroke:#70A5A8;stroke-opacity:.43;stroke-width:1.2;stroke-dasharray:4 7;animation:dash 18s linear infinite}
-  .node{fill:url(#glass);stroke:#164354;stroke-opacity:.68;stroke-width:1.1}
-  .nodeTop{stroke:#E0FFF8;stroke-opacity:.65;stroke-width:1.5;fill:none}
-  .module{opacity:0;animation:rise .8s ease forwards}
-  .m1{animation-delay:.1s}.m2{animation-delay:.25s}.m3{animation-delay:.4s}
-  .m4{animation-delay:.55s}.m5{animation-delay:.7s}.m6{animation-delay:.85s}
-  .pulse{animation:pulse 2.6s ease-in-out infinite}
-  .spin{transform-origin:460px 284px;animation:spin 42s linear infinite}
-  .spinBack{transform-origin:460px 284px;animation:spin 30s linear infinite reverse}
-  .scan{animation:scan 6s ease-in-out infinite}
-  .blink{animation:blink 1s steps(2) infinite}
-  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-  @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes dash{to{stroke-dashoffset:-220}}
-  @keyframes scan{0%{transform:translateY(0);opacity:0}20%{opacity:.35}80%{opacity:.35}100%{transform:translateY(450px);opacity:0}}
-  @keyframes blink{50%{opacity:0}}
-</style>
+
 
 <!-- Dark canvas -->
 <rect width="920" height="560" rx="34" fill="url(#bg)"/>
@@ -159,19 +134,12 @@
 
 
 <style>
-text{font-family:'Courier New',monospace!important}
-.panel,.node{fill:#071722!important;stroke:#00F0D0!important;stroke-opacity:.48!important}
-.panelGlow{fill:#00F0D0!important;opacity:.035!important}
-.edge{stroke:#00F0D0!important;opacity:.58!important}
-.link{stroke:#00F0D0!important;stroke-opacity:.55!important}
-.heading,.name,.title{fill:#E0FFF8!important}
-.muted,.dim,.sub,.desc,.tag,.issuer,.eyebrow,.cat,.num{fill:#70A5A8!important}
-.silver,.tech{fill:#00F0D0!important}
-.white{fill:#E0FFF8!important}
-.scanline{opacity:.16}
-.digital-pulse{animation:digitalPulse 3.2s ease-in-out infinite}
-.digital-scan{animation:digitalScan 8s linear infinite}
-@keyframes digitalPulse{0%,100%{opacity:.35}50%{opacity:1}}
-@keyframes digitalScan{0%{transform:translateY(0);opacity:0}12%{opacity:.22}88%{opacity:.12}100%{transform:translateY(520px);opacity:0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></svg>
+  text{font-family:Arial,Helvetica,sans-serif!important;fill:#263445!important}
+  .silver,.tech,.issuer,.eyebrow,.cat,.num,.sub,.tag,.dim,.muted,.desc,.link{fill:#64748b!important}
+  .white,.heading,.name,.title{fill:#263445!important}
+  .panel,.node{fill:#ffffff!important;stroke:#d9e0e8!important;stroke-opacity:1!important}
+  .panelGlow,.scanline{display:none!important}
+  *{animation:none!important;filter:none!important}
+  svg{background:#f7f9fc}
+</style>
+</svg>
