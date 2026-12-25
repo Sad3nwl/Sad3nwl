@@ -1,19 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430"><defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#211014"/></linearGradient>
-<linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#681013"/><stop offset=".55" stop-color="#a91f20"/><stop offset="1" stop-color="#d4a49b"/></linearGradient>
-<radialGradient id="halo"><stop stop-color="#a51b18" stop-opacity=".32"/><stop offset="1" stop-color="#a51b18" stop-opacity="0"/></radialGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0c11"/><stop offset="1" stop-color="#1d1014"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#761216"/><stop offset=".55" stop-color="#b52a28"/><stop offset="1" stop-color="#d9aaa0"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#a51b20" stop-opacity=".45"/><stop offset="1" stop-color="#a51b20" stop-opacity="0"/></radialGradient>
 <style>
-.bg{fill:url(#bg);stroke:#542126;stroke-width:2}.card{fill:#151217;stroke:#642327;stroke-width:1.5}.title{font:700 30px Arial,sans-serif;fill:#fff5ef;letter-spacing:2px}.sub{font:700 16px Arial,sans-serif;fill:#dba9a0;letter-spacing:1.5px}.txt{font:19px Arial,sans-serif;fill:#f3e8e2}.small{font:16px Arial,sans-serif;fill:#c8b7b1}.line{stroke:url(#red);stroke-width:3;stroke-linecap:round}.num{font:700 17px Arial,sans-serif;fill:#fff}.spark{fill:#eadbd3;opacity:.7}
-@keyframes glow{0%,100%{opacity:.22}50%{opacity:.7}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes sweep{0%{transform:translateX(-300px);opacity:0}25%{opacity:.18}100%{transform:translateX(1500px);opacity:0}}
-.glow{animation:glow 5s ease-in-out infinite}.float{animation:float 6s ease-in-out infinite}.shine{animation:sweep 11s linear infinite}
-</style>
-<circle cx="1080" cy="35" r="170" fill="url(#halo)" class="glow"/>
-</defs><rect class="bg" x="3" y="3" width="1194" height="424" rx="26"/>
-<text x="48" y="62" class="title">ABOUT ME</text><path class="line" d="M48 83H330"/>
-<text x="48" y="130" class="txt">Passionate AI Engineer &amp; Data Analyst | AI &amp; Data Science Student</text>
-<text x="48" y="176" class="txt">I'm an AI &amp; Data Science student at Al-Zaytoonah University of Jordan,</text>
-<text x="48" y="207" class="txt">interested in turning data into insight and ideas into intelligent,</text><text x="48" y="238" class="txt">meaningful solutions.</text>
-<text x="48" y="292" class="sub">AREAS OF INTEREST</text>
-<g class="float" style="animation-delay:0s"><rect class="card" x="48" y="320" width="245" height="65" rx="14"/><text x="66" y="360" class="txt" font-size="17">Machine Learning</text></g><g class="float" style="animation-delay:0.35s"><rect class="card" x="310" y="320" width="205" height="65" rx="14"/><text x="328" y="360" class="txt" font-size="17">Data Science</text></g><g class="float" style="animation-delay:0.7s"><rect class="card" x="532" y="320" width="360" height="65" rx="14"/><text x="550" y="360" class="txt" font-size="17">Natural Language Processing (NLP)</text></g><g class="float" style="animation-delay:1.0499999999999998s"><rect class="card" x="909" y="320" width="240" height="65" rx="14"/><text x="927" y="360" class="txt" font-size="17">Generative AI</text></g>
-<text x="48" y="397" class="sub">CURRENTLY EXPLORING</text><text x="290" y="397" class="txt">Advanced RAG  ·  Explainable AI (XAI)  ·  Deep Learning</text>
-<rect class="shine" x="-300" y="0" width="160" height="430" fill="#fff" opacity=".15" transform="skewX(-20)"/></svg>
+.h{font:700 31px Arial,sans-serif;fill:#fff5ef;letter-spacing:1.8px}.k{font:700 16px Arial,sans-serif;fill:#e0aaa2;letter-spacing:1.2px}.t{font:19px Arial,sans-serif;fill:#f4e9e3}.s{font:16px Arial,sans-serif;fill:#d0bfba}.card{fill:#151319;stroke:#713036;stroke-width:1.5}.rule{stroke:url(#accent);stroke-width:3;stroke-linecap:round}
+@keyframes breathe{0%,100%{opacity:.25}50%{opacity:.65}}@keyframes tail{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(12deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.12)}}
+.aura{animation:breathe 4s ease-in-out infinite}.tail{transform-origin:1030px 245px;animation:tail 2.4s ease-in-out infinite}.catbody{animation:bob 3.8s ease-in-out infinite}.eyes{transform-origin:center;animation:blink 5s infinite}
+</style></defs><rect x="3" y="3" width="1194" height="434" rx="24" fill="url(#bg)" stroke="#59252a" stroke-width="2"/>
+<text x="48" y="65" class="h">ABOUT ME</text><path d="M48 86H330" class="rule"/>
+<text x="48" y="133" class="t">Passionate AI Engineer &amp; Data Analyst | AI &amp; Data Science Student</text>
+<text x="48" y="181" class="t">I'm an AI &amp; Data Science student at Al-Zaytoonah University of Jordan,</text><text x="48" y="213" class="t">interested in turning data into insight and ideas into intelligent,</text><text x="48" y="245" class="t">meaningful solutions.</text>
+<text x="48" y="300" class="k">AREAS OF INTEREST</text>
+<rect class="card" x="48" y="322" width="250" height="58" rx="13"/><text x="64" y="358" class="s">Machine Learning</text><rect class="card" x="310" y="322" width="210" height="58" rx="13"/><text x="326" y="358" class="s">Data Science</text><rect class="card" x="532" y="322" width="360" height="58" rx="13"/><text x="548" y="358" class="s">Natural Language Processing</text><rect class="card" x="910" y="322" width="240" height="58" rx="13"/><text x="926" y="358" class="s">Generative AI</text>
+<text x="48" y="420" class="k">CURRENTLY EXPLORING</text><text x="290" y="420" class="s">Advanced RAG  ·  Explainable AI (XAI)  ·  Deep Learning</text></svg>
