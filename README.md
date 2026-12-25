@@ -10,103 +10,31 @@
 
 </div>
 
-# Hi, I'm Sadeen Abdelalrahman 👋
+<div align="center">
 
-**Passionate AI Engineer & Data Analyst | AI & Data Science Student**
+<img src="assets/about.svg" alt="About Sadeen and areas of interest" width="100%" />
 
-I'm an AI & Data Science student at **Al-Zaytoonah University of Jordan**, interested in turning data into insight and ideas into intelligent, meaningful solutions.
+<img src="assets/skills.svg" alt="Technical skills" width="100%" />
 
-My areas of interest include:
-- Machine Learning
-- Data Science
-- Natural Language Processing (NLP)
-- Generative AI
+<img src="assets/projects.svg" alt="Featured projects" width="100%" />
 
-Currently exploring **Advanced RAG, Explainable AI (XAI), and Deep Learning**.
+<img src="assets/certifications.svg" alt="Certifications and leadership" width="100%" />
 
----
+<img src="assets/connect.svg" alt="Contact and collaboration information" width="100%" />
 
-## 🛠️ Technical Skills
+</div>
 
-| Area | Tools & Technologies |
-|---|---|
-| **Programming** | Python, Java, SQL |
-| **Data Science** | Pandas, NumPy, Plotly, Matplotlib, Seaborn, Power BI |
-| **AI & Machine Learning** | Scikit-learn, TensorFlow, LangChain |
-| **Development Tools** | PyCharm, Google Colab, Jupyter, Streamlit |
-| **Version Control** | Git, GitHub |
-| **Databases** | MySQL |
+## 🔗 Find me online
 
----
-
-## 💻 Featured Projects
-
-### 1. Brain Tumor Detection & XAI
-Brain tumor classification using **MobileNetV2 Transfer Learning**, with **Grad-CAM** explainability.
-
-**Technologies:** MobileNetV2, Grad-CAM
-
-### 2. Arabic RAG Wikipedia
-Arabic Retrieval-Augmented Generation with source-grounded answers from Wikipedia articles.
-
-**Technologies:** LangChain, ChromaDB
-
-### 3. CarInsight Dashboard
-Interactive automotive analytics dashboard with KPIs, dynamic filters, and data visualizations.
-
-**Technologies:** Python, Plotly, Streamlit
-
-### 4. News Classification
-News article classification using TF-IDF feature extraction and Machine Learning algorithms.
-
-**Technologies:** NLP, TF-IDF, Machine Learning
-
-### 5. Arabic Sentiment Analysis
-Arabic review classification into **Positive, Negative, and Mixed** sentiment categories.
-
-**Technologies:** NLP, Python, Machine Learning
-
-### 6. Pharmacy Management System
-Java console application for inventory and prescriptions using Object-Oriented Programming.
-
-**Technologies:** Java, OOP, Encapsulation
-
----
-
-## 📜 Certifications & Leadership
-
-### Leadership
-- **Event Organizer** — Al-Zaytoonah University
-
-### Certifications
-- Azure AI Certification — Microsoft
-- Python for Data Science, AI & Development — IBM / Coursera
-- Databases and SQL for Data Science with Python — IBM / Coursera
-- Data Analysis with Python — IBM / Coursera
-- Object-Oriented Programming Paradigm — HTUx
-- Introduction: Setup Development Environment — HTUx
-
----
+- **LinkedIn:** [Sadeen Abdelrahman](https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322)
+- **Email:** [sadeenabdelrahman2@gmail.com](mailto:sadeenabdelrahman2@gmail.com)
+- **GitHub:** [Sad3nwl](https://github.com/Sad3nwl)
 
 ## 📊 GitHub Activity
 
 Explore my repositories and contribution activity on [GitHub](https://github.com/Sad3nwl).
 
 ---
-
-## 🤝 Let's Connect
-
-I'm always open to collaborating on AI and Data Science projects, exploring new technologies, and connecting with fellow developers.
-
-- **LinkedIn:** [Sadeen Abdelrahman](https://www.linkedin.com/in/sadeen-abdelrahman-3aa607322)
-- **Email:** [sadeenabdelrahman2@gmail.com](mailto:sadeenabdelrahman2@gmail.com)
-- **GitHub:** [Sad3nwl](https://github.com/Sad3nwl)
-
----
-
-> “Building intelligence, one project at a time.”
-
-*Sadeen · AI & Data Science · 2026*
 
 <div align="center">
 
