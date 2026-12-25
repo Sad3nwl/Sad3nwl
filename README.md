@@ -6,6 +6,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sad3nwl/Sad3nwl/main/assets/skills.svg" alt="Programming languages and technical tools" width="100%" />
+<img src="./assets/skills.svg" alt="Programming languages and technical tools" width="100%" />
 
 </div>
