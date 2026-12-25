@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="assets/profile-banner.svg" alt="Sadeen profile banner" width="100%" />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sad3nwl-8f1717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sad3nwl)
+[![AI](https://img.shields.io/badge/Focus-AI%20%26%20Data%20Science-171014?style=for-the-badge)](#)
+[![Profile](https://img.shields.io/badge/Building-intelligent%20solutions-a52a25?style=for-the-badge)](#)
+
+</div>
+
 # Hi, I'm Sadeen Abdelalrahman 👋
 
 **Passionate AI Engineer & Data Analyst | AI & Data Science Student**
@@ -96,4 +108,8 @@ I'm always open to collaborating on AI and Data Science projects, exploring new 
 
 *Sadeen · AI & Data Science · 2026*
 
+<div align="center">
+
 **Think · Experiment · Build · Innovate**
+
+</div>
