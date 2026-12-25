@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390">
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111116"/><stop offset="1" stop-color="#211316"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d1114"/><stop offset=".55" stop-color="#b52b27"/><stop offset="1" stop-color="#d6aaa0"/></linearGradient>
+ <style>
+  .bg{fill:url(#panel);stroke:#542126;stroke-width:2}.heading{font:700 30px Arial,sans-serif;fill:#fff4ed;letter-spacing:2px}.sub{font:16px Arial,sans-serif;fill:#d5aaa2}.body{font:18px Arial,sans-serif;fill:#f1e5df}.muted{font:15px Arial,sans-serif;fill:#bda9a5}.card{fill:#171317;stroke:#6c2528;stroke-width:1.5}.line{stroke:url(#accent);stroke-width:3;stroke-linecap:round}.glow{fill:#b52b27;opacity:.12;filter:blur(18px)}.spark{fill:#eadbd3;opacity:.65}
+  @keyframes pulse{0%,100%{opacity:.28}50%{opacity:.85}}
+  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes sweep{0%{transform:translateX(-220px);opacity:0}30%{opacity:.5}100%{transform:translateX(1200px);opacity:0}}
+  .pulse{animation:pulse 4s ease-in-out infinite}.float{animation:drift 5s ease-in-out infinite}.shine{animation:sweep 8s linear infinite}
+ </style>
+</defs>
+<rect class="bg" x="3" y="3" width="1094" height="384" rx="25"/><circle class="glow pulse" cx="1030" cy="60" r="130"/>
+<text class="heading" x="48" y="65">LET'S CONNECT</text><path class="line" d="M48 88H360"/>
+<text class="body" x="48" y="130">I'm always open to collaborating on AI and Data Science projects,</text><text class="body" x="48" y="160">exploring new technologies, and connecting with fellow developers.</text>
+<g class="float"><rect class="card" x="48" y="205" width="300" height="72" rx="14"/><text class="sub" x="70" y="232">LINKEDIN</text><text class="body" x="70" y="258">Sadeen Abdelrahman</text></g>
+<g class="float" style="animation-delay:.4s"><rect class="card" x="400" y="205" width="300" height="72" rx="14"/><text class="sub" x="422" y="232">EMAIL</text><text class="body" x="422" y="258">sadeenabdelalrahman2@gmail.com</text></g>
+<g class="float" style="animation-delay:.8s"><rect class="card" x="752" y="205" width="300" height="72" rx="14"/><text class="sub" x="774" y="232">GITHUB</text><text class="body" x="774" y="258">Sad3nwl</text></g>
+<text class="sub" x="48" y="330">“Building intelligence, one project at a time.”</text><text class="body" x="48" y="360">Sadeen · AI &amp; Data Science · 2026</text>
+<rect class="shine" x="-220" y="0" width="150" height="390" fill="#ffffff" opacity=".1" transform="skewX(-18)"/>
+</svg>
