@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111116"/><stop offset="1" stop-color="#211316"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d1114"/><stop offset=".55" stop-color="#b52b27"/><stop offset="1" stop-color="#d6aaa0"/></linearGradient>
+ <style>
+  .bg{fill:url(#panel);stroke:#542126;stroke-width:2}.heading{font:700 30px Arial,sans-serif;fill:#fff4ed;letter-spacing:2px}.sub{font:16px Arial,sans-serif;fill:#d5aaa2}.body{font:18px Arial,sans-serif;fill:#f1e5df}.muted{font:15px Arial,sans-serif;fill:#bda9a5}.card{fill:#171317;stroke:#6c2528;stroke-width:1.5}.line{stroke:url(#accent);stroke-width:3;stroke-linecap:round}.glow{fill:#b52b27;opacity:.12;filter:blur(18px)}.spark{fill:#eadbd3;opacity:.65}
+  @keyframes pulse{0%,100%{opacity:.28}50%{opacity:.85}}
+  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes sweep{0%{transform:translateX(-220px);opacity:0}30%{opacity:.5}100%{transform:translateX(1200px);opacity:0}}
+  .pulse{animation:pulse 4s ease-in-out infinite}.float{animation:drift 5s ease-in-out infinite}.shine{animation:sweep 8s linear infinite}
+ </style>
+</defs>
+<rect class="bg" x="3" y="3" width="1094" height="614" rx="25"/><circle class="glow pulse" cx="1020" cy="75" r="130"/>
+<text class="heading" x="48" y="65">CERTIFICATIONS &amp; LEADERSHIP</text><path class="line" d="M48 88H610"/>
+<text class="sub" x="48" y="135">LEADERSHIP</text><rect class="card" x="48" y="155" width="1004" height="62" rx="13"/><rect x="48" y="155" width="8" height="62" rx="4" fill="url(#accent)"/><text class="body" x="78" y="193">Event Organizer  —  Al-Zaytoonah University</text>
+<text class="sub" x="48" y="270">CERTIFICATIONS</text>
+<g class="float" style="animation-delay:0s"><circle cx="65" cy="310" r="6" fill="#b52b27"/><text class="body" x="88" y="316">Azure AI Certification — Microsoft</text></g><g class="float" style="animation-delay:0.2s"><circle cx="65" cy="355" r="6" fill="#b52b27"/><text class="body" x="88" y="361">Python for Data Science, AI & Development — IBM / Coursera</text></g><g class="float" style="animation-delay:0.4s"><circle cx="65" cy="400" r="6" fill="#b52b27"/><text class="body" x="88" y="406">Databases and SQL for Data Science with Python — IBM / Coursera</text></g><g class="float" style="animation-delay:0.6000000000000001s"><circle cx="65" cy="445" r="6" fill="#b52b27"/><text class="body" x="88" y="451">Data Analysis with Python — IBM / Coursera</text></g><g class="float" style="animation-delay:0.8s"><circle cx="65" cy="490" r="6" fill="#b52b27"/><text class="body" x="88" y="496">Object-Oriented Programming Paradigm — HTUx</text></g><g class="float" style="animation-delay:1s"><circle cx="65" cy="535" r="6" fill="#b52b27"/><text class="body" x="88" y="541">Introduction: Setup Development Environment — HTUx</text></g>
+<rect class="shine" x="-220" y="0" width="150" height="620" fill="#ffffff" opacity=".1" transform="skewX(-18)"/>
+</svg>
