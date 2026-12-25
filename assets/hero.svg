@@ -1,39 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Sadeen profile banner with an animated black cat">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#211014"/></linearGradient>
- <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#681013"/><stop offset=".55" stop-color="#a91f20"/><stop offset="1" stop-color="#d4a49b"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#a51b18" stop-opacity=".5"/><stop offset="1" stop-color="#a51b18" stop-opacity="0"/></radialGradient>
- <style>
-  .name{font:700 68px Arial,sans-serif;fill:#fff5ef}.sub{font:700 16px Arial,sans-serif;fill:#dba9a0;letter-spacing:2px}.txt{font:20px Arial,sans-serif;fill:#f3e8e2}
-  @keyframes tail{0%,100%{transform:rotate(0deg)}50%{transform:rotate(13deg)}}
-  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-  @keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.12)}}
-  @keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}
-  .tail{transform-origin:1018px 235px;animation:tail 2.8s ease-in-out infinite}
-  .cat{animation:bob 3.4s ease-in-out infinite}
-  .eye{transform-origin:center;animation:blink 4.6s infinite}
-  .star{animation:twinkle 2.5s ease-in-out infinite}
- </style>
-</defs>
-<rect width="1200" height="340" rx="26" fill="url(#bg)" stroke="#542126" stroke-width="3"/>
-<circle cx="1010" cy="170" r="205" fill="url(#halo)"/>
-<circle cx="1010" cy="170" r="142" fill="#8f1718" opacity=".88"/>
-<circle cx="1010" cy="170" r="124" fill="none" stroke="#e1c2b9" stroke-opacity=".4" stroke-width="2"/>
-<text x="65" y="94" class="sub">HELLO, I'M</text>
-<text x="60" y="174" class="name">SADEEN</text>
-<path d="M65 197H560" stroke="url(#red)" stroke-width="4" stroke-linecap="round"/>
-<text x="65" y="242" class="txt">AI Engineer &amp; Data Science Student</text>
-<text x="65" y="285" class="sub">THINK  ·  EXPERIMENT  ·  BUILD  ·  INNOVATE</text>
-<!-- animated black cat -->
-<g class="tail" fill="none" stroke="#09090c" stroke-width="17" stroke-linecap="round">
- <path d="M1015 247 C1080 256 1094 206 1074 184 C1061 169 1044 180 1052 194"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0c11"/><stop offset="1" stop-color="#1d1014"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#761216"/><stop offset=".55" stop-color="#b52a28"/><stop offset="1" stop-color="#d9aaa0"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#a51b20" stop-opacity=".45"/><stop offset="1" stop-color="#a51b20" stop-opacity="0"/></radialGradient>
+<style>
+.h{font:700 31px Arial,sans-serif;fill:#fff5ef;letter-spacing:1.8px}.k{font:700 16px Arial,sans-serif;fill:#e0aaa2;letter-spacing:1.2px}.t{font:19px Arial,sans-serif;fill:#f4e9e3}.s{font:16px Arial,sans-serif;fill:#d0bfba}.card{fill:#151319;stroke:#713036;stroke-width:1.5}.rule{stroke:url(#accent);stroke-width:3;stroke-linecap:round}
+@keyframes breathe{0%,100%{opacity:.25}50%{opacity:.65}}@keyframes tail{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(12deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.12)}}
+.aura{animation:breathe 4s ease-in-out infinite}.tail{transform-origin:1030px 245px;animation:tail 2.4s ease-in-out infinite}.catbody{animation:bob 3.8s ease-in-out infinite}.eyes{transform-origin:center;animation:blink 5s infinite}
+</style></defs><rect x="3" y="3" width="1194" height="354" rx="24" fill="url(#bg)" stroke="#59252a" stroke-width="2"/>
+<circle cx="1010" cy="174" r="220" fill="url(#aura)" class="aura"/><circle cx="1010" cy="174" r="145" fill="#8e171b" stroke="#d9b9b0" stroke-opacity=".55" stroke-width="2"/>
+<text x="64" y="91" class="k">HELLO, I'M</text><text x="60" y="170" font-family="Arial,sans-serif" font-size="72" font-weight="700" fill="#fff5ef">SADEEN</text><path d="M65 194H585" class="rule"/><text x="65" y="241" class="t">AI Engineer &amp; Data Science Student</text><text x="65" y="291" class="k">THINK  ·  EXPERIMENT  ·  BUILD  ·  INNOVATE</text>
+<!-- Large high-contrast black cat with a pale outline so it remains visible on GitHub -->
+<g class="tail" fill="none" stroke="#09090d" stroke-width="21" stroke-linecap="round"><path d="M1020 264 C1112 290 1142 220 1108 184 C1092 166 1072 183 1085 202"/></g>
+<g class="catbody" stroke="#d9c2bb" stroke-width="4" stroke-linejoin="round">
+<path fill="#08090d" d="M906 296 C907 260 920 229 946 211 L941 130 L1000 167 C1020 160 1044 163 1064 174 L1118 132 L1110 220 C1130 244 1139 271 1137 296 Z"/>
+<path fill="#08090d" d="M942 137 L949 207 L991 171 Z M1067 177 L1113 140 L1106 215 Z"/>
+<path fill="none" stroke="#d9c2bb" stroke-width="3" d="M972 231 Q989 218 1006 231 M1040 231 Q1057 218 1074 231"/>
+<g class="eyes" fill="#e6b9ae" stroke="none"><ellipse cx="990" cy="235" rx="6" ry="10"/><ellipse cx="1057" cy="235" rx="6" ry="10"/></g>
+<path fill="#d9aaa0" stroke="none" d="M1018 251l8 6 8-6z"/><path fill="none" stroke="#e6c9c0" stroke-width="3" d="M1026 257v9m0 0q-9 8-17 0m17 0q9 8 17 0M980 255l-31-7m31 17-30 5m120-15 31-7m-31 17 30 5"/>
 </g>
-<g class="cat">
- <path d="M941 274 C945 237 959 220 978 211 L972 171 L1003 191 C1019 186 1034 188 1048 196 L1077 174 L1072 220 C1092 241 1097 260 1094 284 Z" fill="#08090d" stroke="#030306" stroke-width="4"/>
- <path d="M972 173 L978 209 L1002 194 Z M1048 197 L1072 179 L1068 216 Z" fill="#08090d"/>
- <g class="eye" fill="#d8aaa0"><ellipse cx="1001" cy="236" rx="5" ry="8"/><ellipse cx="1045" cy="236" rx="5" ry="8"/></g>
- <path d="M1017 250 l7 5 7-5 M1024 255 v7" fill="none" stroke="#d8aaa0" stroke-width="2" stroke-linecap="round"/>
- <path d="M987 251 l-25 -5 M987 258 l-24 4 M1060 251 l24 -5 M1060 258 l24 4" stroke="#d8aaa0" stroke-width="1.6" stroke-linecap="round"/>
-</g>
-<g class="star" fill="none" stroke="#eadbd3" stroke-width="3"><path d="M900 85l7 16 17 1-13 11 4 17-15-9-15 9 4-17-13-11 17-1z"/><path d="M1120 92l5 12 13 1-10 8 3 13-11-7-11 7 3-13-10-8 13-1z"/></g>
+<path d="M865 89l9 20 21 2-16 13 5 20-19-11-18 11 5-20-16-13 21-2z" fill="none" stroke="#f0dcd5" stroke-width="3"/>
 </svg>
