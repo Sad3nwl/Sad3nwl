@@ -1,27 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="490" viewBox="0 0 1100 490">
-<defs>
- <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111116"/><stop offset="1" stop-color="#211316"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d1114"/><stop offset=".55" stop-color="#b52b27"/><stop offset="1" stop-color="#d6aaa0"/></linearGradient>
- <style>
-  .bg{fill:url(#panel);stroke:#542126;stroke-width:2}.heading{font:700 30px Arial,sans-serif;fill:#fff4ed;letter-spacing:2px}.sub{font:16px Arial,sans-serif;fill:#d5aaa2}.body{font:18px Arial,sans-serif;fill:#f1e5df}.muted{font:15px Arial,sans-serif;fill:#bda9a5}.card{fill:#171317;stroke:#6c2528;stroke-width:1.5}.line{stroke:url(#accent);stroke-width:3;stroke-linecap:round}.glow{fill:#b52b27;opacity:.12;filter:blur(18px)}.spark{fill:#eadbd3;opacity:.65}
-  @keyframes pulse{0%,100%{opacity:.28}50%{opacity:.85}}
-  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-  @keyframes sweep{0%{transform:translateX(-220px);opacity:0}30%{opacity:.5}100%{transform:translateX(1200px);opacity:0}}
-  .pulse{animation:pulse 4s ease-in-out infinite}.float{animation:drift 5s ease-in-out infinite}.shine{animation:sweep 8s linear infinite}
- </style>
-</defs>
-<rect class="bg" x="3" y="3" width="1094" height="484" rx="25"/>
-<circle class="glow pulse" cx="1000" cy="90" r="130"/><circle cx="1010" cy="90" r="90" fill="none" stroke="#a72a26" stroke-opacity=".35" stroke-width="2"/>
-<text class="heading" x="48" y="65">ABOUT ME</text><path class="line" d="M48 88H300"/>
-<text class="body" x="48" y="135">Passionate AI Engineer &amp; Data Analyst | AI &amp; Data Science Student</text>
-<text class="body" x="48" y="180">I'm an AI &amp; Data Science student at Al-Zaytoonah University of Jordan,</text>
-<text class="body" x="48" y="210">interested in turning data into insight and ideas into intelligent,</text><text class="body" x="48" y="240">meaningful solutions.</text>
-<text class="sub" x="48" y="300">AREAS OF INTEREST</text>
-<g class="float"><rect class="card" x="48" y="322" width="225" height="58" rx="14"/><text class="body" x="70" y="358">Machine Learning</text></g>
-<g class="float" style="animation-delay:.4s"><rect class="card" x="290" y="322" width="190" height="58" rx="14"/><text class="body" x="315" y="358">Data Science</text></g>
-<g class="float" style="animation-delay:.8s"><rect class="card" x="497" y="322" width="260" height="58" rx="14"/><text class="body" x="520" y="358">Natural Language Processing</text></g>
-<g class="float" style="animation-delay:1.2s"><rect class="card" x="774" y="322" width="270" height="58" rx="14"/><text class="body" x="800" y="358">Generative AI</text></g>
-<text class="sub" x="48" y="430">CURRENTLY EXPLORING</text><text class="body" x="48" y="462">Advanced RAG  ·  Explainable AI (XAI)  ·  Deep Learning</text>
-<rect class="shine" x="-220" y="0" width="150" height="490" fill="#ffffff" opacity=".12" transform="skewX(-18)"/>
-<g class="pulse"><path d="M1000 185l8 18 18 8-18 8-8 18-8-18-18-8 18-8z" fill="none" stroke="#e8cfc5" stroke-width="2"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#211014"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#681013"/><stop offset=".55" stop-color="#a91f20"/><stop offset="1" stop-color="#d4a49b"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#a51b18" stop-opacity=".32"/><stop offset="1" stop-color="#a51b18" stop-opacity="0"/></radialGradient>
+<style>
+.bg{fill:url(#bg);stroke:#542126;stroke-width:2}.card{fill:#151217;stroke:#642327;stroke-width:1.5}.title{font:700 30px Arial,sans-serif;fill:#fff5ef;letter-spacing:2px}.sub{font:700 16px Arial,sans-serif;fill:#dba9a0;letter-spacing:1.5px}.txt{font:19px Arial,sans-serif;fill:#f3e8e2}.small{font:16px Arial,sans-serif;fill:#c8b7b1}.line{stroke:url(#red);stroke-width:3;stroke-linecap:round}.num{font:700 17px Arial,sans-serif;fill:#fff}.spark{fill:#eadbd3;opacity:.7}
+@keyframes glow{0%,100%{opacity:.22}50%{opacity:.7}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes sweep{0%{transform:translateX(-300px);opacity:0}25%{opacity:.18}100%{transform:translateX(1500px);opacity:0}}
+.glow{animation:glow 5s ease-in-out infinite}.float{animation:float 6s ease-in-out infinite}.shine{animation:sweep 11s linear infinite}
+</style>
+<circle cx="1080" cy="35" r="170" fill="url(#halo)" class="glow"/>
+</defs><rect class="bg" x="3" y="3" width="1194" height="424" rx="26"/>
+<text x="48" y="62" class="title">ABOUT ME</text><path class="line" d="M48 83H330"/>
+<text x="48" y="130" class="txt">Passionate AI Engineer &amp; Data Analyst | AI &amp; Data Science Student</text>
+<text x="48" y="176" class="txt">I'm an AI &amp; Data Science student at Al-Zaytoonah University of Jordan,</text>
+<text x="48" y="207" class="txt">interested in turning data into insight and ideas into intelligent,</text><text x="48" y="238" class="txt">meaningful solutions.</text>
+<text x="48" y="292" class="sub">AREAS OF INTEREST</text>
+<g class="float" style="animation-delay:0s"><rect class="card" x="48" y="320" width="245" height="65" rx="14"/><text x="66" y="360" class="txt" font-size="17">Machine Learning</text></g><g class="float" style="animation-delay:0.35s"><rect class="card" x="310" y="320" width="205" height="65" rx="14"/><text x="328" y="360" class="txt" font-size="17">Data Science</text></g><g class="float" style="animation-delay:0.7s"><rect class="card" x="532" y="320" width="360" height="65" rx="14"/><text x="550" y="360" class="txt" font-size="17">Natural Language Processing (NLP)</text></g><g class="float" style="animation-delay:1.0499999999999998s"><rect class="card" x="909" y="320" width="240" height="65" rx="14"/><text x="927" y="360" class="txt" font-size="17">Generative AI</text></g>
+<text x="48" y="397" class="sub">CURRENTLY EXPLORING</text><text x="290" y="397" class="txt">Advanced RAG  ·  Explainable AI (XAI)  ·  Deep Learning</text>
+<rect class="shine" x="-300" y="0" width="160" height="430" fill="#fff" opacity=".15" transform="skewX(-20)"/></svg>
