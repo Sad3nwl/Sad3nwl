@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#211014"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#681013"/><stop offset=".55" stop-color="#a91f20"/><stop offset="1" stop-color="#d4a49b"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#a51b18" stop-opacity=".32"/><stop offset="1" stop-color="#a51b18" stop-opacity="0"/></radialGradient>
+<style>
+.bg{fill:url(#bg);stroke:#542126;stroke-width:2}.card{fill:#151217;stroke:#642327;stroke-width:1.5}.title{font:700 30px Arial,sans-serif;fill:#fff5ef;letter-spacing:2px}.sub{font:700 16px Arial,sans-serif;fill:#dba9a0;letter-spacing:1.5px}.txt{font:19px Arial,sans-serif;fill:#f3e8e2}.small{font:16px Arial,sans-serif;fill:#c8b7b1}.line{stroke:url(#red);stroke-width:3;stroke-linecap:round}.num{font:700 17px Arial,sans-serif;fill:#fff}.spark{fill:#eadbd3;opacity:.7}
+@keyframes glow{0%,100%{opacity:.22}50%{opacity:.7}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}@keyframes sweep{0%{transform:translateX(-300px);opacity:0}25%{opacity:.18}100%{transform:translateX(1500px);opacity:0}}
+.glow{animation:glow 5s ease-in-out infinite}.float{animation:float 6s ease-in-out infinite}.shine{animation:sweep 11s linear infinite}
+</style>
+<circle cx="1080" cy="35" r="170" fill="url(#halo)" class="glow"/>
+</defs><rect class="bg" x="3" y="3" width="1194" height="294" rx="26"/>
+<circle cx="1015" cy="150" r="190" fill="#8f1718" opacity=".75"/><circle cx="1015" cy="150" r="155" fill="none" stroke="#e1c2b9" stroke-opacity=".45" stroke-width="2"/><circle cx="1015" cy="150" r="125" fill="none" stroke="#e1c2b9" stroke-opacity=".25" stroke-dasharray="4 9" stroke-width="2"/>
+<path d="M850 65l8 19 19 8-19 8-8 19-8-19-19-8 19-8zM1120 220l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="none" stroke="#eadbd3" stroke-width="3" class="glow"/>
+<text x="65" y="95" class="sub">HELLO, I'M</text><text x="60" y="170" font-family="Arial,sans-serif" font-size="68" font-weight="700" fill="#fff5ef">SADEEN</text><path class="line" d="M65 193H570"/>
+<text x="65" y="235" class="txt">AI Engineer &amp; Data Science Student</text><text x="65" y="270" class="small">THINK  ·  EXPERIMENT  ·  BUILD  ·  INNOVATE</text>
+<rect class="shine" x="-300" y="0" width="160" height="300" fill="#fff" opacity=".2" transform="skewX(-20)"/></svg>
