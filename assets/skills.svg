@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="610" viewBox="0 0 1100 610">
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111116"/><stop offset="1" stop-color="#211316"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d1114"/><stop offset=".55" stop-color="#b52b27"/><stop offset="1" stop-color="#d6aaa0"/></linearGradient>
+ <style>
+  .bg{fill:url(#panel);stroke:#542126;stroke-width:2}.heading{font:700 30px Arial,sans-serif;fill:#fff4ed;letter-spacing:2px}.sub{font:16px Arial,sans-serif;fill:#d5aaa2}.body{font:18px Arial,sans-serif;fill:#f1e5df}.muted{font:15px Arial,sans-serif;fill:#bda9a5}.card{fill:#171317;stroke:#6c2528;stroke-width:1.5}.line{stroke:url(#accent);stroke-width:3;stroke-linecap:round}.glow{fill:#b52b27;opacity:.12;filter:blur(18px)}.spark{fill:#eadbd3;opacity:.65}
+  @keyframes pulse{0%,100%{opacity:.28}50%{opacity:.85}}
+  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes sweep{0%{transform:translateX(-220px);opacity:0}30%{opacity:.5}100%{transform:translateX(1200px);opacity:0}}
+  .pulse{animation:pulse 4s ease-in-out infinite}.float{animation:drift 5s ease-in-out infinite}.shine{animation:sweep 8s linear infinite}
+ </style>
+</defs>
+<rect class="bg" x="3" y="3" width="1094" height="604" rx="25"/><circle class="glow pulse" cx="1040" cy="70" r="130"/>
+<text class="heading" x="48" y="65">TECHNICAL SKILLS</text><path class="line" d="M48 88H390"/>
+<g class="float" style="animation-delay:0s"><rect class="card" x="48" y="115" width="1004" height="62" rx="13"/><rect x="48" y="115" width="8" height="62" rx="4" fill="url(#accent)"/><text class="sub" x="78" y="151">PROGRAMMING</text><text class="body" x="350" y="151">Python  ·  Java  ·  SQL</text></g><g class="float" style="animation-delay:0.25s"><rect class="card" x="48" y="192" width="1004" height="62" rx="13"/><rect x="48" y="192" width="8" height="62" rx="4" fill="url(#accent)"/><text class="sub" x="78" y="228">DATA SCIENCE</text><text class="body" x="350" y="228">Pandas  ·  NumPy  ·  Plotly  ·  Matplotlib  ·  Seaborn  ·  Power BI</text></g><g class="float" style="animation-delay:0.5s"><rect class="card" x="48" y="269" width="1004" height="62" rx="13"/><rect x="48" y="269" width="8" height="62" rx="4" fill="url(#accent)"/><text class="sub" x="78" y="305">AI & MACHINE LEARNING</text><text class="body" x="350" y="305">Scikit-learn  ·  TensorFlow  ·  LangChain</text></g><g class="float" style="animation-delay:0.75s"><rect class="card" x="48" y="346" width="1004" height="62" rx="13"/><rect x="48" y="346" width="8" height="62" rx="4" fill="url(#accent)"/><text class="sub" x="78" y="382">DEVELOPMENT TOOLS</text><text class="body" x="350" y="382">PyCharm  ·  Google Colab  ·  Jupyter  ·  Streamlit</text></g><g class="float" style="animation-delay:1s"><rect class="card" x="48" y="423" width="1004" height="62" rx="13"/><rect x="48" y="423" width="8" height="62" rx="4" fill="url(#accent)"/><text class="sub" x="78" y="459">VERSION CONTROL</text><text class="body" x="350" y="459">Git  ·  GitHub</text></g><g class="float" style="animation-delay:1.25s"><rect class="card" x="48" y="500" width="1004" height="62" rx="13"/><rect x="48" y="500" width="8" height="62" rx="4" fill="url(#accent)"/><text class="sub" x="78" y="536">DATABASES</text><text class="body" x="350" y="536">MySQL</text></g>
+<rect class="shine" x="-220" y="0" width="150" height="610" fill="#ffffff" opacity=".12" transform="skewX(-18)"/>
+</svg>
